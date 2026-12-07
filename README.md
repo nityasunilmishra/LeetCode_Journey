@@ -45,6 +45,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0051-n-queens/) | Hard |
+| [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
 | [0078-subsets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0137-single-number-ii/) | Medium |
@@ -71,6 +72,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0860-lemonade-change/) | Easy |
 ## Sorting
@@ -81,4 +83,8 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
 <!---LeetCode Topics End-->
