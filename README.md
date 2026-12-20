@@ -50,6 +50,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0078-subsets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0137-single-number-ii/) | Medium |
+| [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
 | [0260-single-number-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0260-single-number-iii/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
@@ -68,6 +69,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0029-divide-two-integers/) | Medium |
+| [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
 | [0507-perfect-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0507-perfect-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -115,4 +117,24 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0020-valid-parentheses/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
