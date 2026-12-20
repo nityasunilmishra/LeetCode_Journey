@@ -68,6 +68,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0029-divide-two-integers/) | Medium |
+| [0507-perfect-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0507-perfect-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
