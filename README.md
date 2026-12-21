@@ -44,6 +44,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0039-combination-sum/) | Medium |
 | [0051-n-queens](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
 | [0057-insert-interval](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0057-insert-interval/) | Medium |
@@ -60,6 +61,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0039-combination-sum/) | Medium |
 | [0051-n-queens](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0078-subsets/) | Medium |
 ## Algorithm X
