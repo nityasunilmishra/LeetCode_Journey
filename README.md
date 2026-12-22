@@ -56,6 +56,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0136-single-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0137-single-number-ii/) | Medium |
 | [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
+| [0216-combination-sum-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0216-combination-sum-iii/) | Medium |
 | [0260-single-number-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0260-single-number-iii/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
@@ -69,6 +70,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0051-n-queens](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0090-subsets-ii/) | Medium |
+| [0216-combination-sum-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0216-combination-sum-iii/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
