@@ -89,6 +89,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0148-sort-list](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0148-sort-list/) | Medium |
 | [0344-reverse-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0344-reverse-string/) | Easy |
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -103,6 +104,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0148-sort-list](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0148-sort-list/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
 ## Quicksort
@@ -171,4 +173,16 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0079-word-search/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0148-sort-list](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0148-sort-list/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0148-sort-list](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0148-sort-list/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0148-sort-list](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0148-sort-list/) | Medium |
 <!---LeetCode Topics End-->
