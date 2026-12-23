@@ -51,6 +51,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
 | [0057-insert-interval](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0057-insert-interval/) | Medium |
 | [0078-subsets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0090-subsets-ii/) | Medium |
 | [0119-pascals-triangle-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0136-single-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0136-single-number/) | Easy |
@@ -70,6 +71,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0040-combination-sum-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0090-subsets-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0216-combination-sum-iii/) | Medium |
@@ -121,6 +123,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0013-roman-to-integer](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0020-valid-parentheses/) | Easy |
+| [0079-word-search](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0079-word-search/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0344-reverse-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0344-reverse-string/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -160,4 +163,12 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0079-word-search](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0079-word-search/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0079-word-search](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0079-word-search/) | Medium |
 <!---LeetCode Topics End-->
