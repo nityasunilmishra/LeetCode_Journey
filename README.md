@@ -71,6 +71,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0051-n-queens](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0090-subsets-ii/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0216-combination-sum-iii/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
@@ -111,6 +112,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | ------- | ------- |
 | [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
 | [0119-pascals-triangle-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0119-pascals-triangle-ii/) | Easy |
+| [0131-palindrome-partitioning](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
 ## String
@@ -119,6 +121,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0013-roman-to-integer](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0020-valid-parentheses/) | Easy |
+| [0131-palindrome-partitioning](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0344-reverse-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0344-reverse-string/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
