@@ -55,6 +55,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0079-word-search](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0090-subsets-ii/) | Medium |
 | [0119-pascals-triangle-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0119-pascals-triangle-ii/) | Easy |
+| [0135-candy](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0135-candy/) | Hard |
 | [0136-single-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0137-single-number-ii/) | Medium |
 | [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
@@ -99,6 +100,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
+| [0135-candy](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0135-candy/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
