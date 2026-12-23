@@ -47,6 +47,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0040-combination-sum-ii/) | Medium |
+| [0045-jump-game-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0045-jump-game-ii/) | Medium |
 | [0051-n-queens](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
 | [0057-insert-interval](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0057-insert-interval/) | Medium |
@@ -96,6 +97,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
@@ -114,6 +116,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0055-jump-game/) | Medium |
 | [0119-pascals-triangle-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0131-palindrome-partitioning/) | Medium |
