@@ -2,6 +2,6 @@
 class Solution {
 public:
     int bulbSwitch(int n) {
-        return static_cast<int>(std::sqrt(n));
+        return static_cast<int>(sqrt(n));
     }
 };
