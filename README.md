@@ -87,6 +87,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0013-roman-to-integer](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0029-divide-two-integers](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0029-divide-two-integers/) | Medium |
 | [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
+| [0319-bulb-switcher](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0319-bulb-switcher/) | Medium |
 | [0507-perfect-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0507-perfect-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -190,4 +191,8 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0148-sort-list](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0148-sort-list/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
