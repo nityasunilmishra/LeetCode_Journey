@@ -129,6 +129,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0020-valid-parentheses/) | Easy |
@@ -170,6 +171,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 ## Depth-First Search
@@ -199,6 +201,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
