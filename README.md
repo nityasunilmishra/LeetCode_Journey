@@ -138,6 +138,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0079-word-search](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0079-word-search/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0344-reverse-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0344-reverse-string/) | Easy |
+| [0424-longest-repeating-character-replacement](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Stack
@@ -176,6 +177,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0003-longest-substring-without-repeating-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0424-longest-repeating-character-replacement](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0904-fruit-into-baskets/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -205,6 +207,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0424-longest-repeating-character-replacement](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
