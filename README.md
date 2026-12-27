@@ -92,6 +92,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
 | [0319-bulb-switcher](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0319-bulb-switcher/) | Medium |
 | [0507-perfect-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0507-perfect-number/) | Easy |
+| [3894-traffic-signal-color](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -143,6 +144,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [3894-traffic-signal-color](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3894-traffic-signal-color/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -226,4 +228,8 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
