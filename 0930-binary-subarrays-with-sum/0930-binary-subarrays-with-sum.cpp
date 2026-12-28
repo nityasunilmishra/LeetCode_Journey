@@ -1,23 +1,28 @@
 class Solution {
-public:
-    int numSubarraysWithSum(vector<int>& nums, int goal) {
-        unordered_map<int, int> mp;
-        mp[0] = 1; 
+private:
+    int atMost(vector<int>& nums, int goal) {
+        if (goal < 0) return 0;
 
+        int left = 0;
         int sum = 0;
         int count = 0;
+        int n = nums.size();
 
-        for (int i = 0; i < nums.size(); i++) {
-            sum += nums[i];
-            int rem = sum - goal;
+        for (int right = 0; right < n; right++) {
+            sum += nums[right];
 
-            if (mp.find(rem) != mp.end()) {
-                count += mp[rem];
+            while (sum > goal) {
+                sum -= nums[left];
+                left++;
             }
-
-            mp[sum]++;
+            count += right - left + 1;
         }
 
         return count;
+    }
+
+public:
+    int numSubarraysWithSum(vector<int>& nums, int goal) {
+        return atMost(nums, goal) - atMost(nums, goal - 1);
     }
 };
