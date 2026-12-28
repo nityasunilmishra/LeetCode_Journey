@@ -67,6 +67,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0904-fruit-into-baskets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Backtracking
@@ -93,6 +94,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0204-count-primes](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0204-count-primes/) | Medium |
 | [0319-bulb-switcher](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0319-bulb-switcher/) | Medium |
 | [0507-perfect-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0507-perfect-number/) | Easy |
+| [1248-count-number-of-nice-subarrays](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [3894-traffic-signal-color](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -186,6 +188,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0424-longest-repeating-character-replacement](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -220,6 +223,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0904-fruit-into-baskets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Prefix Sum
@@ -227,6 +231,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | ------- | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
