@@ -70,6 +70,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [1248-count-number-of-nice-subarrays](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -233,6 +234,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [1004-max-consecutive-ones-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
