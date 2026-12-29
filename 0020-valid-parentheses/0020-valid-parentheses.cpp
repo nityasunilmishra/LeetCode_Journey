@@ -1,18 +1,21 @@
 class Solution {
 public:
     bool isValid(string s) {
-        vector<char> test;
-        for (int i = 0; i < s.size(); i++) {
-            if (s[i] == '(' || s[i] == '{' || s[i] == '[') {
-                test.push_back(s[i]);
+        stack<char> st;
+        for (char c : s) {
+            if (c == '(' || c == '{' || c == '[') {
+                st.push(c);
             } else {
-                if (test.empty()) return false;
-                if (s[i] == ')' && test.back() == '(') test.pop_back();
-                else if (s[i] == ']' && test.back() == '[') test.pop_back();
-                else if (s[i] == '}' && test.back() == '{') test.pop_back();
-                else return false;
+                if (st.empty()) return false;
+                if ((c == ')' && st.top() == '(') ||
+                    (c == ']' && st.top() == '[') ||
+                    (c == '}' && st.top() == '{')) {
+                    st.pop();
+                } else {
+                    return false;
+                }
             }
         }
-        return test.empty();
+        return st.empty();
     }
 };
