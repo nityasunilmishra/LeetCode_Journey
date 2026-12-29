@@ -3,19 +3,16 @@ public:
     vector<int> nextGreaterElements(vector<int>& nums) {
         int n = nums.size();
         vector<int> ans(n, -1);
-        stack<int> st;
-
-        int i = 0;
-        while (i < n * 2) {
+        stack<int> st; 
+        for (int i = 2 * n - 1; i >= 0; i--) {
             int curr = nums[i % n];
-            while (!st.empty() && nums[st.top()] < curr) {
-                ans[st.top()] = curr;
+            while (!st.empty() && st.top() <= curr) {
                 st.pop();
             }
-            if (i < n) {
-                st.push(i);
+            if (i < n && !st.empty()) {
+                ans[i] = st.top();
             }
-            i++;
+            st.push(curr);
         }
         return ans;
     }
