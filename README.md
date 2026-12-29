@@ -63,6 +63,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0260-single-number-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0260-single-number-iii/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
+| [0496-next-greater-element-i](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0860-lemonade-change](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0860-lemonade-change/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -156,6 +157,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0020-valid-parentheses](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0020-valid-parentheses/) | Easy |
 | [0225-implement-stack-using-queues](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0496-next-greater-element-i](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -190,6 +192,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0076-minimum-window-substring](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0496-next-greater-element-i](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -262,4 +265,8 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0232-implement-queue-using-stacks/) | Easy |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0496-next-greater-element-i](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0496-next-greater-element-i/) | Easy |
 <!---LeetCode Topics End-->
