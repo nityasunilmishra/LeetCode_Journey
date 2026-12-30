@@ -65,6 +65,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0455-assign-cookies](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0455-assign-cookies/) | Easy |
 | [0496-next-greater-element-i](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0735-asteroid-collision](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0735-asteroid-collision/) | Medium |
 | [0860-lemonade-change](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0860-lemonade-change/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -163,6 +164,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0496-next-greater-element-i](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0735-asteroid-collision](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0735-asteroid-collision/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -255,6 +257,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0735-asteroid-collision](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0735-asteroid-collision/) | Medium |
 | [3894-traffic-signal-color](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3894-traffic-signal-color/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
