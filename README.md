@@ -73,6 +73,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [1248-count-number-of-nice-subarrays](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -151,6 +152,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3894-traffic-signal-color/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -200,6 +202,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0992-subarrays-with-k-different-integers](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1248-count-number-of-nice-subarrays](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -257,6 +260,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
