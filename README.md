@@ -76,6 +76,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -168,6 +169,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0678-valid-parenthesis-string](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0735-asteroid-collision](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0735-asteroid-collision/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -283,6 +285,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0496-next-greater-element-i](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
