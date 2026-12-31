@@ -283,4 +283,8 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | [0496-next-greater-element-i](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
