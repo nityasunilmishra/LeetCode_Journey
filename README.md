@@ -260,6 +260,7 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0278-first-bad-version/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -292,4 +293,8 @@ Feel free to reach out if you want to discuss code, share learning resources, or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/nityasunilmishra/LeetCode_Journey/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
