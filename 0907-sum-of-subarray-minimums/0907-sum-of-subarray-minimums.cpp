@@ -4,36 +4,35 @@ public:
         int n = arr.size();
         const int MOD = 1e9 + 7;
 
-        vector<int> left(n, 1); 
-        vector<int> right(n, 1); 
+        vector<int> nse(n, n);
+        vector<int> pse(n, -1);
         stack<int> st;
 
-        
-        for (int i = 0; i < n; ++i) {
-            while (!st.empty() && arr[st.top()] >= arr[i]) {
-                st.pop();
-            }
-            left[i] = st.empty() ? (i + 1) : (i - st.top());
-            st.push(i);
-        }
-
-        while (!st.empty()) st.pop();
-
-        
-        for (int i = n - 1; i >= 0; --i) {
+        for (int i = n - 1; i >= 0; i--) {
             while (!st.empty() && arr[st.top()] > arr[i]) {
                 st.pop();
             }
-            right[i] = st.empty() ? (n - i) : (st.top() - i);
+            if (!st.empty())
+                nse[i] = st.top();
             st.push(i);
         }
 
-        long long ans = 0;
-        for (int i = 0; i < n; ++i) {
-            long long contrib = (((long long)arr[i] * left[i]) % MOD * right[i]) % MOD;
-            ans = (ans + contrib) % MOD;
+        st = stack<int>();
+
+        for (int i = 0; i <= n - 1; i++) {
+            while (!st.empty() && arr[st.top()] >= arr[i]) {
+                st.pop();
+            }
+            if (!st.empty())
+                pse[i] = st.top();
+            st.push(i);
         }
 
-        return ans;
+        long long sum = 0;
+        for (int i = 0; i < n; i++) {
+            long long contrib = 1LL * (i - pse[i]) * (nse[i] - i) * arr[i];
+            sum = (sum + contrib % MOD) % MOD;
+        }
+        return static_cast<int>(sum);
     }
 };
